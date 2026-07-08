@@ -1,2 +1,8 @@
 # Tecnicatura-2026-
-Projecto Tobi
+Tobias Aguilera
+
+2026
+
+Programacion Y Robotica
+
+
